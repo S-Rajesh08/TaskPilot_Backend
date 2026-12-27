@@ -19,7 +19,7 @@ const initialize=async()=>{
     }
     app.use(chatroute)
     
-app.listen(8000,()=>{
+app.listen(process.env.PORT || 8000,()=>{
     console.log("Server is running at 8000")
 })
 }
